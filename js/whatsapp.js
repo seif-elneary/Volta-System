@@ -175,6 +175,34 @@ ${note}
     ========================================= */
 
     openWhatsAppGroup(message);
+
+    clearCartAfterSend(noteInput);
+}
+
+
+/* =========================================
+   CLEAR CART AFTER SEND
+========================================= */
+
+function clearCartAfterSend(noteInput) {
+
+    localStorage.removeItem("voltaCart");
+
+    if (typeof cart !== "undefined" && Array.isArray(cart)) {
+        cart.length = 0;
+    }
+
+    if (noteInput) {
+        noteInput.value = "";
+    }
+
+    if (typeof renderCart === "function") {
+        renderCart();
+    }
+
+    if (typeof updateCartCount === "function") {
+        updateCartCount();
+    }
 }
 
 
