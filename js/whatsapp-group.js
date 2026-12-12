@@ -64,17 +64,16 @@ function showGroupToast(text) {
 
 function openWhatsAppGroup(message) {
 
-    const copied = copyTextToClipboard(message);
+    copyTextToClipboard(message);
 
-    if (copied) {
-        showGroupToast("✅ تم نسخ الطلب، الصقه في الجروب واضغط إرسال");
-    } else {
-        window.prompt("انسخ الطلب ده والصقه في الجروب:", message);
-    }
+    showGroupToast("اختار جروب Volta store واضغط إرسال");
 
-    const opened = window.open(WHATSAPP_GROUP_LINK, "_blank");
+    const whatsappURL =
+        "https://wa.me/?text=" + encodeURIComponent(message);
+
+    const opened = window.open(whatsappURL, "_blank");
 
     if (!opened) {
-        window.location.href = WHATSAPP_GROUP_LINK;
+        window.location.href = whatsappURL;
     }
 }
