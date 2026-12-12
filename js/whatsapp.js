@@ -174,14 +174,7 @@ ${note}
        WHATSAPP URL
     ========================================= */
 
-    const whatsappURL =
-        `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
-
-
-    window.open(
-        whatsappURL,
-        "_blank"
-    );
+    openWhatsAppGroup(message);
 }
 
 

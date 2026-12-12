@@ -615,21 +615,14 @@ ${productsText}
                    WHATSAPP URL
                 =============================== */
 
-                const whatsappURL =
-                    "https://wa.me/" +
-                    phone +
-                    "?text=" +
-                    encodeURIComponent(message);
+                openWhatsAppGroup(message);
 
 
                 /* ===============================
                    OPEN WHATSAPP
                 =============================== */
 
-                window.open(
-                    whatsappURL,
-                    "_blank"
-                );
+                
 
             }
         );
