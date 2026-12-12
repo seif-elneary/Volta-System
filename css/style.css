@@ -292,6 +292,10 @@ button {
     background: var(--accent-light);
 }
 
+.support-icon {
+    background: #e7f8ee;
+}
+
 
 /* =========================================
    Card Content
