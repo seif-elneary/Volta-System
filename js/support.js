@@ -19,7 +19,7 @@
             <button type="button" class="support-close" id="supportClose" aria-label="إغلاق">✕</button>
 
             <div class="support-head">
-                <div class="support-head-icon">🛟</div>
+                <img class="support-head-logo" src="assets/se-logo.webp" alt="SE Logo">
                 <div>
                     <span class="support-engineer" id="supportTitle"><bdi>Eng/Seif Elneary</bdi></span>
                     <span class="support-sub">الدعم الفني | Volta</span>
