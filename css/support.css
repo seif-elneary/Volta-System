@@ -162,3 +162,24 @@ body.dark-mode .support-icon {
 .support-send:hover {
     background: #1fb857;
 }
+
+.support-head-logo {
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 0 0 2px #1e6fff33, 0 4px 14px rgba(30, 111, 255, 0.35);
+}
+
+.support-icon {
+    background: transparent !important;
+}
+
+.support-card-logo {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 14px rgba(30, 111, 255, 0.3);
+}
