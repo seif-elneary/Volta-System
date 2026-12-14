@@ -37,24 +37,24 @@
 
     <meta name="apple-mobile-web-app-title" content="Volta">
 
-    <link rel="apple-touch-icon" href="assets/icons/volta-180.png">
+    <link rel="apple-touch-icon" href="assets/logo.png">
 
-    <link rel="icon" type="image/png" href="assets/icons/volta-192.png">
+    <link rel="icon" type="image/png" href="assets/logo.png">
 
 
     <!-- =====================================
          CSS
     ====================================== -->
 
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=3">
 
-    <link rel="stylesheet" href="css/prices.css">
+    <link rel="stylesheet" href="css/prices.css?v=3">
 
-    <link rel="stylesheet" href="css/cart.css">
+    <link rel="stylesheet" href="css/cart.css?v=3">
 
-    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/responsive.css?v=3">
 
-    <link rel="stylesheet" href="css/prices-responsive.css">
+    <link rel="stylesheet" href="css/prices-responsive.css?v=3">
 
 </head>
 
@@ -763,14 +763,14 @@
          JAVASCRIPT
     ====================================== -->
 
-    <script src="js/cart.js"></script>
+    <script src="js/cart.js?v=3"></script>
 
-    <script src="js/whatsapp-group.js"></script>
-    <script src="js/whatsapp.js"></script>
+    <script src="js/whatsapp-group.js?v=3"></script>
+    <script src="js/whatsapp.js?v=3"></script>
 
-    <script src="js/prices.js"></script>
+    <script src="js/prices.js?v=3"></script>
 
-    <script src="js/theme.js"></script>
+    <script src="js/theme.js?v=3"></script>
 
 
     <!-- =====================================
@@ -1027,42 +1027,7 @@ ${productsText}
          SERVICE WORKER
     ====================================== -->
 
-    <script>
-        if (
-            "serviceWorker" in navigator
-        ) {
-
-            window.addEventListener(
-                "load",
-                function() {
-
-                    navigator.serviceWorker
-                        .register("./sw.js")
-                        .then(
-                            function() {
-
-                                console.log(
-                                    "Volta PWA Ready"
-                                );
-
-                            }
-                        )
-                        .catch(
-                            function(error) {
-
-                                console.error(
-                                    "Service Worker Error:",
-                                    error
-                                );
-
-                            }
-                        );
-
-                }
-            );
-
-        }
-    </script>
+    
 
 
 </body>
