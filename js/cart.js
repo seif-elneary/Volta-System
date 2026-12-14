@@ -2,7 +2,31 @@
    VOLTA - CART SYSTEM
 ========================================= */
 
-let cart = JSON.parse(localStorage.getItem("voltaCart")) || [];
+/* =========================================
+   CART KEY (one cart per section)
+========================================= */
+
+var VOLTA_CART_KEY = (function () {
+
+    var page = (location.pathname.split("/").pop() || "")
+        .replace(".html", "")
+        .toLowerCase();
+
+    var keys = {
+        cafe: "voltaCart_cafe",
+        restaurant: "voltaCart_restaurant",
+        factory: "voltaCart_factory"
+    };
+
+    return keys[page] || ("voltaCart_" + (page || "home"));
+})();
+
+try {
+    localStorage.removeItem("voltaCart");
+} catch (e) {}
+
+
+let cart = JSON.parse(localStorage.getItem(VOLTA_CART_KEY)) || [];
 
 const cartButton = document.getElementById("cartButton");
 const cartCount = document.getElementById("cartCount");
@@ -20,7 +44,7 @@ const cartTotalItems = document.getElementById("cartTotalItems");
 ========================================= */
 
 function saveCart() {
-    localStorage.setItem("voltaCart", JSON.stringify(cart));
+    localStorage.setItem(VOLTA_CART_KEY, JSON.stringify(cart));
 }
 
 

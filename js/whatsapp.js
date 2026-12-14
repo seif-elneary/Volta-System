@@ -11,7 +11,7 @@ const WHATSAPP_NUMBER = "201280061001";
 function sendOrderToWhatsApp() {
 
     const cart =
-        JSON.parse(localStorage.getItem("voltaCart")) || [];
+        JSON.parse(localStorage.getItem(VOLTA_CART_KEY)) || [];
 
     const noteInput =
         document.getElementById("orderNote");
@@ -186,7 +186,7 @@ ${note}
 
 function clearCartAfterSend(noteInput) {
 
-    localStorage.removeItem("voltaCart");
+    localStorage.removeItem(VOLTA_CART_KEY);
 
     if (typeof cart !== "undefined" && Array.isArray(cart)) {
         cart.length = 0;
