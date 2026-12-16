@@ -460,7 +460,7 @@ const restaurantProducts = [
     { id: 47, name: "تتبلية حار", unit: "قطعة", image: "assets/products/restaurant/47.webp" },
     { id: 48, name: "لفة فويل", unit: "قطعة", image: "assets/products/restaurant/48.webp" },
     { id: 49, name: "تتبيلة عادي", unit: "جرام", image: "assets/products/restaurant/49.webp" },
-    { id: 50, name: "ليمون", unit: "قطعة", image: "assets/products/restaurant/50.webp" },
+    { id: 50, name: "ليمون", unit: "جرام", image: "assets/products/restaurant/50.webp" },
     { id: 51, name: "تركي مدخن", unit: "قطعة", image: "assets/products/restaurant/51.webp" },
     { id: 52, name: "ليمون معصفر", unit: "قطعة", image: "assets/products/restaurant/52.webp" },
     { id: 53, name: "توابل بطاطس", unit: "قطعة", image: "assets/products/restaurant/53.webp" },
