@@ -304,14 +304,14 @@ const cafeProducts = [
     {
         id: 47,
         name: "ليمون",
-        unit: "كيلو",
+        unit: "جرام",
         image: "assets/products/cafe/47.webp"
     },
 
     {
         id: 49,
         name: "مارشميلو",
-        unit: "جرام",
+        unit: "قطعة",
         image: "assets/products/cafe/49.webp"
     },
 
@@ -437,7 +437,7 @@ const cafeProducts = [
     {
         id: 75,
         name: "نعناع فتلة",
-        unit: "قطعة",
+        unit: "فتلة",
         image: "assets/products/cafe/75.webp"
     },
 
@@ -479,7 +479,7 @@ const cafeProducts = [
     {
         id: 81,
         name: "ينسون",
-        unit: "جرام",
+        unit: "فتلة",
         image: "assets/products/cafe/81.webp"
     },
 
@@ -682,7 +682,7 @@ const cafeProducts = [
     {
         id: 110,
         name: "شاي اخضر",
-        unit: "جرام",
+        unit: "فتلة",
         image: "assets/products/cafe/110.webp"
     },
 
@@ -724,7 +724,7 @@ const cafeProducts = [
     {
         id: 116,
         name: "شاي فواكة",
-        unit: "جرام",
+        unit: "فتلة",
         image: "assets/products/cafe/116.webp"
     },
 
@@ -794,7 +794,7 @@ const cafeProducts = [
     {
         id: 126,
         name: "عود قرفة",
-        unit: "عود",
+        unit: "جرام",
         image: "assets/products/cafe/126.webp"
     },
 
