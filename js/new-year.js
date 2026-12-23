@@ -44,6 +44,12 @@
         "background:rgba(255,255,255,.15);color:#fff;font-size:18px;line-height:1;" +
         "border:none;cursor:pointer;transition:background .2s}" +
         ".ny-close:hover{background:rgba(255,255,255,.3)}" +
+        ".ny-by{position:absolute;left:14px;top:50%;transform:translateY(-50%);" +
+        "padding:5px 12px;border-radius:999px;border:1px solid rgba(246,197,106,.5);" +
+        "background:rgba(255,255,255,.08);color:#f6c56a;font-size:13px;font-weight:700;" +
+        "letter-spacing:.3px;white-space:nowrap}" +
+        "@media (max-width:640px){.ny-by{position:relative;left:auto;top:auto;transform:none;" +
+        "display:inline-block;margin-top:6px;font-size:12px;padding:3px 10px}}" +
         ".ny-snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:900}" +
         "@keyframes nyShine{to{background-position:300% 0}}" +
         "@keyframes nyTwinkle{from{opacity:.5}to{opacity:1}}" +
@@ -77,6 +83,7 @@
         banner.innerHTML =
             '<p class="ny-title">✨ Welcome <span class="ny-year">2027</span> ✨</p>' +
             '<p class="ny-sub">كل سنة وانتم طيبين 🎉</p>' +
+            '<span class="ny-by">ENG Seif Elneary</span>' +
             '<button type="button" class="ny-close" aria-label="إغلاق">×</button>';
 
         banner.querySelector(".ny-close").addEventListener("click", function() {
