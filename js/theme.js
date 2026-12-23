@@ -1,3 +1,10 @@
+/* NEW YEAR 2027 */
+(function() {
+    var s = document.createElement("script");
+    s.src = "js/new-year.js?v=1";
+    document.head.appendChild(s);
+})();
+
 document.addEventListener("DOMContentLoaded", function() {
 
     const themeToggle = document.getElementById("themeToggle");
